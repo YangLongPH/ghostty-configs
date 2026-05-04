@@ -1,0 +1,17 @@
+#!/bin/bash
+# theme = "dark:Catppuccin Mocha,light:Catppuccin Latte"
+# theme = dark:cyberdream,light:cyberdream-light
+# theme = cyberdream
+# theme = "Monokai Classic"
+theme = "Monokai Pro"
+# theme = ayu
+# theme = Desert
+# theme = nordfox
+# theme = "Gruvbox Dark"
+# theme = Dracula
+
+# selection-background = #3c4048
+# selection-foreground = #ffffff
+cursor-style = block
+background-opacity = 0.9
+background-blur = true
